@@ -1,0 +1,16 @@
+C:\Users\Александр\Lab4_ISRPO\bin\Debug\net11.0\Lab4_ISRPO.exe
+C:\Users\Александр\Lab4_ISRPO\bin\Debug\net11.0\Lab4_ISRPO.deps.json
+C:\Users\Александр\Lab4_ISRPO\bin\Debug\net11.0\Lab4_ISRPO.runtimeconfig.json
+C:\Users\Александр\Lab4_ISRPO\bin\Debug\net11.0\Lab4_ISRPO.runtimeconfig.dev.json
+C:\Users\Александр\Lab4_ISRPO\bin\Debug\net11.0\Lab4_ISRPO.dll
+C:\Users\Александр\Lab4_ISRPO\bin\Debug\net11.0\Lab4_ISRPO.pdb
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\Lab4_ISRPO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\Lab4_ISRPO.AssemblyInfoInputs.cache
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\Lab4_ISRPO.AssemblyInfo.cs
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\Lab4_ISRPO.csproj.CoreCompileInputs.cache
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\Lab4_ISRPO.dll
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\refint\Lab4_ISRPO.dll
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\Lab4_ISRPO.pdb
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\Lab4_ISRPO.genruntimeconfig.cache
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\ref\Lab4_ISRPO.dll
+C:\Users\Александр\Lab4_ISRPO\obj\Debug\net11.0\Lab4_ISRPO.csproj.Up2Date
